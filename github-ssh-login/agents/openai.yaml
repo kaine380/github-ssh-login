@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub SSH Login"
+  short_description: "Set up and verify GitHub SSH auth"
+  default_prompt: "Use $github-ssh-login to configure and verify SSH login to GitHub on this machine."
